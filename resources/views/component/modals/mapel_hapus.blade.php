@@ -1,4 +1,4 @@
-<!-- Modal Konfirmasi Hapus Siswa -->
+<!-- Modal Konfirmasi Hapus Mapel -->
 @foreach ($data as $key)
 
     <div class="modal fade" id="hapusModal{{ $key->id }}" tabindex="-1" aria-hidden="true">
